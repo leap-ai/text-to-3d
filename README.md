@@ -9,11 +9,11 @@
 
 [See the brass gramophone turn on Leap](https://www.tryleap.ai/models/meshy/meshy-6-text?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=text-to-3d_gallery). Try a local mesh first. Then check the price of your own prompt, run Meshy 6 and save the GLB for Blender.
 
-[Use this template](https://github.com/leap-ai/text-to-3d/generate) · [Generation guide](https://www.tryleap.ai/docs/generations?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=text-to-3d_docs) · [Get an API key](https://app.tryleap.ai/go/api?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=text-to-3d_readme)
+[Use this template](https://github.com/leap-ai/text-to-3d/generate) · [Meshy 6 setup](https://www.tryleap.ai/docs/examples/github?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=text-to-3d_docs#text-to-3d-with-meshy-6) · [Meshy 6 models](https://www.tryleap.ai/models/meshy/meshy-6-text?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=text-to-3d_product) · [Get an API key](https://app.tryleap.ai/go/api?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=text-to-3d_readme)
 
-## Open a mesh without an API key
+## Open a sample mesh offline
 
-Use Node.js 24.2 or newer. No packages to install.
+Node.js 24.2 or later builds a crystal from the included data. You need no API key or extra packages. [Make your own GLB](#make-your-own-glb) with a workspace key. Quotes are free. A successful run uses paid credit.
 
 ```sh
 git clone https://github.com/leap-ai/text-to-3d.git
@@ -54,3 +54,5 @@ The script saves the first self-contained GLB up to 128 MiB as `model.glb`. It c
 [How polling and retries work](https://www.tryleap.ai/docs/generations) · [Rig a character](https://www.tryleap.ai/docs/examples/rig-and-animate-3d) · [More examples](https://github.com/leap-ai)
 
 The tests simulate quotes, job status and downloads. They never start a paid run. [MIT](LICENSE) covers the code and crystal. The header uses Leap's public Meshy 6 catalog artwork.
+
+[Leap API and MCP](https://www.tryleap.ai/developers?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=text-to-3d_developers)
